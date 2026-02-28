@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Qualité</title>
+  <link rel="stylesheet" href="./css/main.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+  <link rel="icon" href="./pics/logoooo.png">
+</head>
+<body>
+  
+  <!-- Start Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="./pics/logoooo.png" alt="logo"><h1>CAFÉ QUALITÉ</h1>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link p-lg-4" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link p-lg-4" href="./html/products.html">Products</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link p-lg-4" href="./html/favorites.html">Favorites</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link p-lg-4" href="./html/about us.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link p-lg-4" href="./html/contact.html">Contact</a>
+          </li>
+        </ul>
+        <div class="header-icon">
+          <a href="./html/cart.html"><i class='bx bxs-cart-alt'></i><span id="cart-count">0</span></a>
+          <i class='bx bxs-search' id="search-icon"></i>
+        </div>
+        <div class="search-box">
+          <input type="search" name="" id="search-input" placeholder="Search Here...">
+          <button type="submit" class="btn">Search</button>        
+        </div>
+
+      </div>
+    </div>
+  </nav>
+  <!-- Finish Navbar -->
+
+  <!-- Start Inside -->
+  <div class="landing d-flex justify-content-center align-items-center">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 ld">
+          <div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+              <div class="carousel-item active" data-bs-interval="10000">
+                <img src="./pics/pic4.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                  <h2>WELCOME TO CAFÉ QUALITÉ</h2>
+                  <p>YOUR FAVORITE COFFEE SELLER</p>
+                </div>
+              </div>
+              <div class="carousel-item" data-bs-interval="2000">
+                <img src="./pics/pic2.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                  <h2>SHOP NOW</h2>
+                  <p>AND GET A DISCOUNT</p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <img src="./pics/pic3.png" class="d-block w-100" alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                  <h2>HAVE FUN</h2>
+                  <p>ENJOY</p>
+                </div>
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+            <div class="button-container">
+              <a href="./html/products.html" class="btn col-3 ">Shop Now</a>
+            </div>
+
+          </div>
+          
+        </div>
+        <div class="col-md-6">
+          <div class="about">
+            <div class="text-center about-text">
+              <h2>OUR HISTORY</h2>
+              <p>Welcome to Café Qualité, where we bring you the finest coffee experience. Our journey began with a passion for quality coffee and a desire to share that passion with the world. At Café Qualité, we believe that coffee is not just a beverage but a lifestyle, a culture, and an art.</p>
+              <a href="./html/about us.html" class="btn">Learn More</a>
+            </div>
+          </div>
+        </div>
+        <div class="products">
+          <div class="heading">
+            <h1><i class='bx bxs-coffee-bean'></i>Our popular products<i class='bx bxs-coffee-bean'></i></h1>
+          </div>
+        <div class="card-group">
+            <div class="card">
+              <div class="img-container">
+                <img src="./pics/arabica.png" class="card-img-top" alt="...">
+              </div>
+                <div class="card-body">
+                    <h5 class="card-title">Arabica</h5>
+                    <p class="card-text">Arabica coffee beans, kissed by mountain mists, cradle a symphony of flavors. Each sip reveals a love story of delicate sweetness and floral whispers, enchanting hearts with every aromatic embrace.</p>
+                      <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                          <a href="#" class="btn add-to-cart" data-id="1" data-name="Arabica" data-price="100">Add to cart</a>
+                          <div class="fav">
+                            <input type="checkbox"  id="favorite-1" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-1" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                        </div>
+                </div>
+            </div>
+          </div>
+            <div class="card">
+              <div class="img-container">
+                <img src="./pics/robusta.png" class="card-img-top" alt="...">
+              </div>
+                <div class="card-body">
+                    <h5 class="card-title">Robusta</h5>
+                    <p class="card-text">In the heart of robusta beans lies a fiery passion, bold and unyielding. With every sip, their rugged charm ignites the soul, a love as strong and enduring as the morning sun.</p>
+                      <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                          <a href="#" class="btn add-to-cart" data-id="21" data-name="Robusta" data-price="100">Add to cart</a>
+                          <div class="fav">
+                            <input type="checkbox"  id="favorite-21" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-21" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+            </div>
+            
+        </div>
+        <div class="card-group">
+          <div class="card">
+            <div class="img-container">
+            <img src="./pics/geisha.png" class="card-img-top" alt="...">
+          </div>
+            <div class="card-body">
+                <h5 class="card-title">Geisha</h5>
+                <p class="card-text">Geisha coffee beans, ethereal and rare, dance gracefully upon the palate, each sip a journey through lush landscapes of floral ecstasy. Their allure captivates, their essence enchants, a love affair divine.
+                  </p>
+                  <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                      <a href="#" class="btn add-to-cart" data-id="5" data-name="Geisha" data-price="100">Add to cart</a>
+                      <div class="fav">
+                        <input type="checkbox"  id="favorite-5" name="favorite-checkbox" value="favorite-button">
+                        <label for="favorite-5" class="container">
+                          <div class="action">
+                            <span class="option-1">Add to Favorites</span>
+                            <span class="option-2">Added to Favorites</span>
+                          </div>
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                        </label>
+                      </div>
+                    </div>
+                  </div>
+            </div>
+        </div>
+            <div class="card">
+              <div class="img-container">
+                <img src="./pics/jamaican blue mountain.png" class="card-img-top" alt="...">
+              </div>
+                <div class="card-body">
+                    <h5 class="card-title">Jamaican Blue Mountain</h5>
+                    <p class="card-text">Jamaican Blue Mountain coffee beans, cradled by misty peaks, hold secrets of love in every cup. Their smooth caress, kissed by Caribbean breezes, enchants souls with a taste of paradise's embrace.
+                      </p>
+                      <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                          <a href="#" class="btn add-to-cart" data-id="9" data-name="Jamaican Blue Mountain" data-price="100">Add to cart</a>
+                          <div class="fav">
+                            <input type="checkbox" id="favorite-9" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-9" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                        </div>
+                      </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col customers">
+      <div class="heading">
+        <h1>Our customer's</h1>
+      </div>
+      <div class="customer-container">
+        <div class="box">
+          <div class="coffee">
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+          </div>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis odit adipisci fuga ad eos tempora!</p>
+          <h3>Anna</h3>
+          <img src="./pics/Anna.jpeg" alt="..."> 
+        </div>
+        <div class="box">
+          <div class="coffee">
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+          </div>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis odit adipisci fuga ad eos tempora!</p>
+          <h3>Caramel</h3>
+          <img src="./pics/caramel.jpeg" alt="...">
+        </div>
+        <div class="box">
+          <div class="coffee">
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+          </div>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis odit adipisci fuga ad eos tempora!</p>
+          <h3>Choco</h3>
+          <img src="./pics/choco.jpeg" alt="...">
+        </div>
+        <div class="box">
+          <div class="coffee">
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+          </div>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis odit adipisci fuga ad eos tempora!</p>
+          <h3>Lea</h3>
+          <img src="./pics/lea.png" alt="...">
+          
+        </div>
+
+
+      </div>
+    </div>
+    
+      
+    
+      </div>
+    </div>
+  </div>
+  <!-- Finish Inside -->
+
+  <!-- Start Footer -->
+  <footer>
+    <div class="footer container">
+      <div class="footer1 row">
+        <div class="ligne col-md-4">
+          <h5>Commercial Service</h5>
+          <p>0694443182</p>
+          <p>commercialservice@cafequalite.ma</p>
+        </div>
+        <div class="ligne col-md-4">
+          <h5>Shipping All Around Morocco</h5>
+          <p>At home or at work</p>
+        </div>
+        <div class="ligne col-md-4">
+          <h5>Adapted Payment</h5>
+          <p>Pay online or pay at shipping</p>
+        </div>
+        
+      </div>
+      <div class="footer2 col-12">
+        <p class="text-center"><i class='bx bxs-coffee-bean'></i>
+          <i class='bx bxs-coffee-bean'></i>
+          <i class='bx bxs-coffee-bean'></i>
+          <i class='bx bxs-coffee-bean'></i>  &copy; 2024 CAFÉ QUALITÉ  <i class='bx bxs-coffee-bean'></i>
+          <i class='bx bxs-coffee-bean'></i>
+          <i class='bx bxs-coffee-bean'></i>
+          <i class='bx bxs-coffee-bean'></i>
+        </p>
+        
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Finish Footer -->
+  
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist./js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+  <script src="./js/main.js"></script>
+  <script src="./js/cart.js"></script>
+  <script src="./js/favorites.js"></script>
+</body>
+</html>

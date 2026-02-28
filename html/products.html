@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Qualité</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    <link rel="icon" href="../pics/logoooo.png">
+    
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../pics/logoooo.png" alt="logo"><h1>CAFÉ QUALITÉ</h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link p-lg-4" aria-current="page" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link p-lg-4" href="#">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link p-lg-4" href="favorites.html">Favorites</a>
+                      </li>
+                    <li class="nav-item">
+                        <a class="nav-link p-lg-4" href="about us.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link p-lg-4" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <div class="header-icon">
+                    <a href="cart.html"><i class='bx bxs-cart-alt'></i><span id="cart-count">0</span></a>
+                    <i class='bx bxs-search' id="search-icon"></i>
+                </div>
+                <div class="search-box">
+                    <input type="search" name="" id="search-input" placeholder="Search Here...">
+                    <button type="submit" class="btn">Search</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="landing">
+        <div class="heading">
+            <h1><i class='bx bxs-coffee-bean'></i>Choose from our 29 types of coffee beans<i class='bx bxs-coffee-bean'></i></h1><br><br>
+            <div id="category-filter" >
+              <a data-category="all" class="btn"><i class='bx bx-filter'></i>All</a>
+              <a data-category="arabica" class="btn"><i class='bx bx-filter'></i>Arabica</a>
+              <a data-category="robusta" class="btn"><i class='bx bx-filter'></i>Robusta</a>
+              <a data-category="jamaica" class="btn"><i class='bx bx-filter'></i>Jamaica</a>
+              <a data-category="ruiro" class="btn"><i class='bx bx-filter'></i>Ruiro</a>
+            </div>
+          </div>
+    <div class="card-group">
+        <div class="card" id="arabica" data-category="arabica">
+            <div class="img-container">
+          <img src="../pics/arabica.png" class="card-img-top" alt="...">
+        </div>
+          <div class="card-body">
+              <h5 class="card-title">Arabica</h5>
+              <p class="card-text">Arabica coffee beans, kissed by mountain mists, cradle a symphony of flavors. Each sip reveals a love story of delicate sweetness and floral whispers, enchanting hearts with every aromatic embrace.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#"  class="btn add-to-cart" data-id="1" data-name="Arabica" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-1" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-1" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+          <div class="card" id="bourbon" data-category="arabica">
+            <div class="img-container">
+              <img src="../pics/bourbon.png" class="card-img-top" alt="...">
+            </div>
+              <div class="card-body">
+                  <h5 class="card-title">Bourbon</h5>
+                  <p class="card-text">Bourbon coffee beans, nurtured by sunlit highlands, unfold a rich tapestry of caramel and fruit. Each sip whispers a timeless romance, weaving passion and warmth into every exquisite, velvety drop.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                            <a href="#" class="btn add-to-cart" data-id="2" data-name="Bourbon" data-price="100">Add to cart</a>
+                            <div class="fav">
+                                <input type="checkbox"  id="favorite-2" name="favorite-checkbox" value="favorite-button">
+                                <label for="favorite-2" class="container">
+                                  <div class="action">
+                                    <span class="option-1">Add to Favorites</span>
+                                    <span class="option-2">Added to Favorites</span>
+                                  </div>
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    
+                                </label>
+                              </div>
+                        </div>
+                      </div>
+              </div>
+          </div>
+      </div>
+      <div class="card-group">
+        <div class="card" data-category="arabica">
+            <div class="img-container">
+          <img src="../pics/catimor.png" class="card-img-top" alt="...">
+        </div>
+          <div class="card-body">
+              <h5 class="card-title">Catimor</h5>
+              <p class="card-text">Catimor coffee beans, born from mountain mists and kissed by tropical breezes, offer a love story of resilience and flavor. Their earthy essence dances on the palate, a tantalizing embrace of nature's affection.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="3" data-name="Catimor" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-3" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-3" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+          <div class="card" data-category="arabica">
+            <div class="img-container">
+              <img src="../pics/caturra.png" class="card-img-top" alt="...">
+            </div>
+              <div class="card-body">
+                  <h5 class="card-title">Caturra</h5>
+                  <p class="card-text">Caturra coffee beans, delicate darlings of the coffee world, whisper their love story through every sip. Their vibrant aroma and smooth taste caress the senses, a sweet serenade of passion and allure.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                            <a href="#" class="btn add-to-cart" data-id="4" data-name="Caturra" data-price="100">Add to cart</a>
+                            <div class="fav">
+                                <input type="checkbox"  id="favorite-4" name="favorite-checkbox" value="favorite-button">
+                                <label for="favorite-4" class="container">
+                                  <div class="action">
+                                    <span class="option-1">Add to Favorites</span>
+                                    <span class="option-2">Added to Favorites</span>
+                                  </div>
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    
+                                </label>
+                              </div>
+                        </div>
+                      </div>
+              </div>
+          </div>
+      </div>
+      <div class="card-group">
+        <div class="card" data-category="arabica">
+            <div class="img-container">
+          <img src="../pics/geisha.png" class="card-img-top" alt="...">
+        </div>
+          <div class="card-body">
+              <h5 class="card-title">Geisha</h5>
+              <p class="card-text">Geisha coffee beans, ethereal and rare, dance gracefully upon the palate, each sip a journey through lush landscapes of floral ecstasy. Their allure captivates, their essence enchants, a love affair divine.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="5" data-name="Geisha" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-5" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-5" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+          <div class="card" data-category="arabica">
+            <div class="img-container">
+              <img src="../pics/harar.png" class="card-img-top" alt="...">
+            </div>
+              <div class="card-body">
+                  <h5 class="card-title">Harar</h5>
+                  <p class="card-text">Harar coffee beans, born of ancient lands kissed by the Ethiopian sun, whisper tales of spice and mystique. Each sip evokes a journey through time, a passionate embrace of history and flavor.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                             <a href="#" class="btn add-to-cart" data-id="6" data-name="Harar" data-price="100">Add to cart</a>
+                             <div class="fav">
+                                <input type="checkbox"  id="favorite-6" name="favorite-checkbox" value="favorite-button">
+                                <label for="favorite-6" class="container">
+                                  <div class="action">
+                                    <span class="option-1">Add to Favorites</span>
+                                    <span class="option-2">Added to Favorites</span>
+                                  </div>
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    
+                                </label>
+                              </div>
+                        </div>
+                      </div>
+              </div>
+          </div>
+      </div>
+      <div class="card-group">
+        <div class="card" data-category="arabica">
+            <div class="img-container">
+          <img src="../pics/icatu.png" class="card-img-top" alt="...">
+        </div>
+          <div class="card-body">
+              <h5 class="card-title">Icatu</h5>
+              <p class="card-text">Icatu coffee beans, nurtured by gentle Brazilian breezes, dance in harmony with the earth's rhythm. Their essence captures the allure of tropical nights, promising a symphony of flavors with each sip.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="7" data-name="Icatu" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-7" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-7" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+          <div class="card" data-category="arabica">
+            <div class="img-container">
+              <img src="../pics/jackson.png" class="card-img-top" alt="...">
+            </div>
+              <div class="card-body">
+                  <h5 class="card-title">Jackson</h5>
+                  <p class="card-text">Jackson coffee beans, born amidst the rugged terrains of Kenya, embody the spirit of adventure and mystique. With each sip, they unveil tales of distant lands and whispers of untold romance.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                            <a href="#" class="btn add-to-cart" data-id="8" data-name="Jackson" data-price="100">Add to cart</a>
+                            <div class="fav">
+                                <input type="checkbox"  id="favorite-8" name="favorite-checkbox" value="favorite-button">
+                                <label for="favorite-8" class="container">
+                                  <div class="action">
+                                    <span class="option-1">Add to Favorites</span>
+                                    <span class="option-2">Added to Favorites</span>
+                                  </div>
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    
+                                </label>
+                              </div>
+                        </div>
+                      </div>
+              </div>
+          </div>
+      </div>
+      
+      <div class="card-group">
+        <div class="card" data-category="jamaica">
+            <div class="img-container">
+          <img src="../pics/jamaican blue mountain.png" class="card-img-top" alt="...">
+        </div>
+          <div class="card-body">
+              <h5 class="card-title">Jamaican Blue Mountain</h5>
+              <p class="card-text">Jamaican Blue Mountain coffee beans, cradled by misty peaks, hold secrets of love in every cup. Their smooth caress, kissed by Caribbean breezes, enchants souls with a taste of paradise's embrace.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="9" data-name="Jamaican Blue Mountain" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-9" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-9" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+          <div class="card" data-category="arabica">
+            <div class="img-container">
+              <img src="../pics/java.png" class="card-img-top" alt="...">
+            </div>
+              <div class="card-body">
+                  <h5 class="card-title">Java</h5>
+                  <p class="card-text">Java coffee beans, kissed by the sun in the land of mystique, whisper tales of ancient allure. Their rich aroma, like a love letter from tropical shores, ignites passion with every sip.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag"></div>
+                        <a href="#" class="btn add-to-cart" data-id="10" data-name="Java" data-price="100">Add to cart</a>
+                      </div>
+              </div>
+          </div>
+      </div>
+      <div class="card-group">
+        <div class="card" data-category="arabica">
+            <div class="img-container">
+          <img src="../pics/jember.png" class="card-img-top" alt="...">
+        </div>
+          <div class="card-body">
+              <h5 class="card-title">Jember</h5>
+              <p class="card-text">In the embrace of Jember's fertile earth, coffee beans flourish with an exotic charm. Their essence, a symphony of flavors, dances on the tongue, weaving tales of love and longing.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="11" data-name="Jember" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-11" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-11" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+          <div class="card" data-category="arabica">
+            <div class="img-container">
+              <img src="../pics/kent.png" class="card-img-top" alt="...">
+            </div>
+              <div class="card-body">
+                  <h5 class="card-title">Kent</h5>
+                  <p class="card-text">Nestled in lush groves, Kent beans whisper tales of timeless elegance. With each sip, their delicate notes entwine, invoking a sense of passion that lingers like a gentle caress at dusk.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                            <a href="#" class="btn add-to-cart" data-id="12" data-name="Kent" data-price="100">Add to cart</a>
+                            <div class="fav">
+                                <input type="checkbox"  id="favorite-12" name="favorite-checkbox" value="favorite-button">
+                                <label for="favorite-12" class="container">
+                                  <div class="action">
+                                    <span class="option-1">Add to Favorites</span>
+                                    <span class="option-2">Added to Favorites</span>
+                                  </div>
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    
+                                </label>
+                              </div>
+                        </div>
+                      </div>
+              </div>
+          </div>
+      </div>
+      <div class="card-group">
+        <div class="card" data-category="arabica">
+            <div class="img-container">
+          <img src="../pics/kona.png" class="card-img-top" alt="...">
+        </div>
+          <div class="card-body">
+              <h5 class="card-title">Kona</h5>
+              <p class="card-text">In the heart of Hawaii's embrace, Kona beans unfold a love story with every brew. Their smooth essence dances on the palate, a serenade of flavor echoing the island's enchanting allure.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="13" data-name="Kona" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-13" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-13" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+          <div class="card" data-category="arabica">
+            <div class="img-container">
+              <img src="../pics/liberica.png" class="card-img-top" alt="...">
+            </div>
+              <div class="card-body">
+                  <h5 class="card-title">Liberica</h5>
+                  <p class="card-text">Liberica beans, bold and distinctive, embody a tale of exotic allure. From the depths of tropical forests, they whisper secrets of adventure, igniting passion with every rich, earthy sip.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                           <a href="#" class="btn add-to-cart" data-id="14" data-name="Liberica" data-price="100">Add to cart</a>
+                           <div class="fav">
+                            <input type="checkbox"  id="favorite-14" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-14" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                        </div>
+                      </div>
+              </div>
+          </div>
+      </div>
+      <div class="card-group">
+        <div class="card" data-category="arabica">
+            <div class="img-container">
+          <img src="../pics/maragatura.png" class="card-img-top" alt="...">
+        </div>
+          <div class="card-body">
+              <h5 class="card-title">Maragatura</h5>
+              <p class="card-text">Maragatura beans, kissed by the sun, evoke a symphony of flavors. With each sip, they weave a story of love and warmth, drawing you into their embrace with their exquisite aroma.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="15" data-name="Maragatura" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-15" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-15" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+          <div class="card" data-category="arabica">
+              <img src="../pics/maragogype.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Maragogype</h5>
+                  <p class="card-text">Maragogype beans, like whispers of affection, tenderly caress the senses. Their large, elegant stature belies their gentle nature, inviting you to savor moments of pure indulgence with every sip.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                            <a href="#" class="btn add-to-cart" data-id="16" data-name="Maragogype" data-price="100">Add to cart</a>
+                            <div class="fav">
+                                <input type="checkbox"  id="favorite-16" name="favorite-checkbox" value="favorite-button">
+                                <label for="favorite-16" class="container">
+                                  <div class="action">
+                                    <span class="option-1">Add to Favorites</span>
+                                    <span class="option-2">Added to Favorites</span>
+                                  </div>
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    
+                                </label>
+                              </div>
+                        </div>
+                      </div>
+              </div>
+          </div>
+      </div>
+      <div class="card-group">
+        <div class="card" data-category="arabica">
+          <img src="../pics/mocha.png" class="card-img-top" alt="...">
+          <div class="card-body">
+              <h5 class="card-title">Mocha</h5>
+              <p class="card-text">Mocha beans, a symphony of passion, entwine with rich history and exotic allure. Their aroma, like a love letter from distant lands, whispers of indulgent moments shared under moonlit skies.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="17" data-name="Mocha" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-17" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-17" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+          <div class="card" data-category="arabica">
+              <img src="../pics/mundo novo.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Mundo novo</h5>
+                  <p class="card-text">In the embrace of Mundo Novo beans, discover a love affair with flavor. Their essence dances on the palate, a romantic journey through lush landscapes and tantalizing sensations, forever entwined in coffee's embrace.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                            <a href="#" class="btn add-to-cart" data-id="18" data-name="Mundo novo" data-price="100">Add to cart</a>
+                            <div class="fav">
+                                <input type="checkbox"  id="favorite-18" name="favorite-checkbox" value="favorite-button">
+                                <label for="favorite-18" class="container">
+                                  <div class="action">
+                                    <span class="option-1">Add to Favorites</span>
+                                    <span class="option-2">Added to Favorites</span>
+                                  </div>
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    
+                                </label>
+                              </div>
+                        </div>
+                      </div>
+              </div>
+          </div>
+      </div>
+      <div class="card-group">
+        <div class="card" data-category="arabica">
+          <img src="../pics/pacamara.png" class="card-img-top" alt="...">
+          <div class="card-body">
+              <h5 class="card-title">Pacamara</h5>
+              <p class="card-text">Pacamara beans, a symphony of love notes in every sip. With each taste, immerse in a romance of rich flavors, whispering tales of passion from exotic lands, forever enchanting the soul.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="19" data-name="Pacamara" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-19" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-19" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+          <div class="card" data-category="arabica">
+              <img src="../pics/pacas.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Pacas</h5>
+                  <p class="card-text">Pacas beans, a whispered promise of bliss, tenderly brewed into every cup. Their delicate essence dances on the palate, an ode to love's gentle embrace, lingering in each aromatic sip.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                            <a href="#" class="btn add-to-cart" data-id="20" data-name="Pacas" data-price="100">Add to cart</a>
+                            <div class="fav">
+                                <input type="checkbox"  id="favorite-20" name="favorite-checkbox" value="favorite-button">
+                                <label for="favorite-20" class="container">
+                                  <div class="action">
+                                    <span class="option-1">Add to Favorites</span>
+                                    <span class="option-2">Added to Favorites</span>
+                                  </div>
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    
+                                </label>
+                              </div>
+                        </div>
+                      </div>
+              </div>
+          </div>
+      </div>
+      <div class="card-group">
+        <div class="card" data-category="robusta">
+          <img src="../pics/robusta.png" class="card-img-top" alt="...">
+          <div class="card-body">
+              <h5 class="card-title">Robusta</h5>
+              <p class="card-text">In the heart of robusta beans lies a fiery passion, bold and unyielding. With every sip, their rugged charm ignites the soul, a love as strong and enduring as the morning sun.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="21" data-name="Robusta" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-21" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-21" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+          <div class="card" data-category="ruiro">
+              <img src="../pics/ruiro.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">Ruiro</h5>
+                  <p class="card-text">In the embrace of Ruiru's beans, find a love story brewed in richness and depth. Their essence whispers tales of exotic lands, weaving passion into every fragrant sip of morning dew.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                            <a href="#" class="btn add-to-cart" data-id="22" data-name="Ruiro" data-price="100">Add to cart</a>
+                            <div class="fav">
+                                <input type="checkbox"  id="favorite-22" name="favorite-checkbox" value="favorite-button">
+                                <label for="favorite-22" class="container">
+                                  <div class="action">
+                                    <span class="option-1">Add to Favorites</span>
+                                    <span class="option-2">Added to Favorites</span>
+                                  </div>
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    
+                                </label>
+                              </div>
+                        </div>
+                      </div>
+              </div>
+          </div>
+      </div>
+      <div class="card-group">
+        <div class="card" data-category="arabica">
+          <img src="../pics/sagada.png" class="card-img-top" alt="...">
+          <div class="card-body">
+              <h5 class="card-title">Sagada</h5>
+              <p class="card-text">Sagada's beans, kissed by the Philippine sun, carry the essence of mountain romance. With every sip, feel the cool breeze, taste the warmth of love, and journey through misty dreams.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="23" data-name="Sagada" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-23" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-23" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div> 
+      </div>
+          <div class="card" data-category="arabica">
+              <img src="../pics/sl-28.png" class="card-img-top" alt="...">
+              <div class="card-body">
+                  <h5 class="card-title">SL-28</h5>
+                  <p class="card-text">SL-28, a whisper from Kenya's heart, dances on your palate like a love song. Its aroma, as enchanting as a moonlit night, beckons you to taste the passion of the African soil.
+                    </p>
+                    <div class="price">
+                        <p>100 dh</p>
+                        <div class="price-tag">
+                            <a href="#" class="btn add-to-cart" data-id="24" data-name="SL-28" data-price="100">Add to cart</a>
+                            <div class="fav">
+                                <input type="checkbox"  id="favorite-24" name="favorite-checkbox" value="favorite-button">
+                                <label for="favorite-24" class="container">
+                                  <div class="action">
+                                    <span class="option-1">Add to Favorites</span>
+                                    <span class="option-2">Added to Favorites</span>
+                                  </div>
+                                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+    
+                                </label>
+                              </div>
+                        </div>
+                      </div>
+              </div>
+          </div>
+      </div>
+      <div class="card-group">
+        <div class="card" data-category="arabica">
+          <img src="../pics/sl-34.png" class="card-img-top" alt="...">
+          <div class="card-body">
+              <h5 class="card-title">SL-34</h5>
+              <p class="card-text">SL-34, a melody of Kenya's embrace, caresses your senses with its smooth allure. Each sip, a love letter from the earth, whispers of the land's devotion in every cherished moment.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="25" data-name="SL-34" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-25" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-25" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+      
+      
+        <div class="card" data-category="arabica">
+            <img src="../pics/sumatra.png" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Sumatra</h5>
+                <p class="card-text">In the mist-kissed mountains of Sumatra, coffee beans awaken with a love song. Their rich, earthy notes dance on your palate, weaving tales of passion and whispers of ancient forests.
+                  <div class="price">
+                      <p>100 dh</p>
+                      <div class="price-tag">
+                          <a href="#" class="btn add-to-cart" data-id="26" data-name="Sumatra" data-price="100">Add to cart</a>
+                          <div class="fav">
+                            <input type="checkbox"  id="favorite-26" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-26" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                      </div>
+                    </div>
+            </div>
+        </div>
+      </div>
+        <div class="card-group">
+        <div class="card" data-category="arabica">
+          <img src="../pics/tanzania peaberry.png" class="card-img-top" alt="...">
+          <div class="card-body">
+              <h5 class="card-title">Tanzania peaberry</h5>
+              <p class="card-text">In Tanzania's lush embrace, peaberry coffee beans bloom as rare gems of affection. Their sweet whispers caress your senses, promising a journey through enchanted landscapes with every sip.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="27" data-name="tanzania peaberry" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-27" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-27" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+      <div class="card" data-category="arabica">
+          <img src="../pics/timor.png" class="card-img-top" alt="...">
+          <div class="card-body">
+              <h5 class="card-title">Timor</h5>
+              <p class="card-text">In the heart of Timor, where verdant hills meet azure skies, coffee beans ripen under love's watchful gaze. Each sip is a journey, a tender embrace of passion and tradition.
+                </p>
+                <div class="price">
+                    <p>100 dh</p>
+                    <div class="price-tag">
+                        <a href="#" class="btn add-to-cart" data-id="28" data-name="timor" data-price="100">Add to cart</a>
+                        <div class="fav">
+                            <input type="checkbox"  id="favorite-28" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-28" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                    </div>
+                  </div>
+          </div>
+      </div>
+      </div>
+        <div class="card-group" >
+        <div class="card" data-category="arabica">
+            <img src="../pics/typica.png" class="card-img-top" alt="...">
+            <div class="card-body">
+                <h5 class="card-title">Typica</h5>
+                <p class="card-text">In the gentle embrace of sun-kissed slopes, Typica coffee beans flourish, their essence entwined with the whispers of a thousand mornings, a love story brewed in each delicate sip.
+                  </p>
+                  <div class="price">
+                      <p>100 dh</p>
+                      <div class="price-tag">
+                          <a href="#" class="btn add-to-cart" data-id="29" data-name="typica" data-price="100">Add to cart</a>
+                          <div class="fav">
+                            <input type="checkbox"  id="favorite-29" name="favorite-checkbox" value="favorite-button">
+                            <label for="favorite-29" class="container">
+                              <div class="action">
+                                <span class="option-1">Add to Favorites</span>
+                                <span class="option-2">Added to Favorites</span>
+                              </div>
+                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-heart"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+
+                            </label>
+                          </div>
+                      </div>
+                    </div>
+            </div>
+        </div>
+        <div class="card invisible " >
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi excepturi officiis, consequatur voluptates quis, provident eos possimus eius quae illum porro animi minima, laudantium voluptate nam corporis dolore error sint.
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="footer container">
+        <div class="footer1 row">
+          <div class="ligne col-md-4">
+            <h5>Commercial Service</h5>
+            <p>0694443182</p>
+            <p>commercialservice@cafequalite.ma</p>
+          </div>
+          <div class="ligne col-md-4">
+            <h5>Shipping All Around Morocco</h5>
+            <p>At home or at work</p>
+          </div>
+          <div class="ligne col-md-4">
+            <h5>Adapted Payment</h5>
+            <p>Pay online or pay at shipping</p>
+          </div>
+          
+        </div>
+        <div class="footer2 col-12">
+          <p class="text-center"><i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>  &copy; 2024 CAFÉ QUALITÉ  <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+            <i class='bx bxs-coffee-bean'></i>
+          </p>
+          
+        </div>
+      </div>
+    </footer>
+   
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/favorites.js"></script>
+</body>
+</html>
